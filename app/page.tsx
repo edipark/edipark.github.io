@@ -45,7 +45,7 @@ export default function Home() {
             <a href="https://www.youtube.com/@SunghyunPark-l3u" target="_blank" rel="noreferrer">YouTube</a>
           </div>
           <p className="contact-line">
-            <a href="mailto:edi_park@yonsei.ac.kr">edi_park [at] yonsei.ac.kr</a>
+            <a href="mailto:shpark011212@gmail.com">shpark011212 [at] gmail.com</a>
             <span>Seoul, Korea</span>
             <span>Robotics · Control · AI</span>
           </p>
