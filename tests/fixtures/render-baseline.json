@@ -4,7 +4,7 @@
   "cssSha256": "2cbf4eb65ffb3cc100db6efc2511b2e53a01bc5ca0303fae1b8e65a023f9374e",
   "sourceCssSha256": "601877ee2b2221675a4566aa466db80588b1a16691e6bdbdc00faf9676a6b389",
   "assets": {
-    "/cv.pdf": "205c01db624e707d27866adc516fcab2c6dc36e2330416f8aa3645aff2bf8299",
+    "/cv.pdf": "03ff8a6d85a3f0a4b57b003911f7c320938aff9d2eb95845f4e96cf127623a09",
     "/images/JOSE_fig.png": "7c936a3d64cf41b29f1ce21e0408aa8ed7062120871fa45d5c8a4ef9a2e460c8",
     "/images/cohub.jpg": "212439b277c82ab9f0452e3e2a39ba66b24477f0b049971924d92707d2e007a7",
     "/images/profile.jpg": "c2157e6b85ef8370bb2c9e0771f2cb1fe3136c9a3b550bf0a34f6f16695dac1d",
@@ -49,6 +49,12 @@
       "date": "2026-11-23",
       "reason": "Gmail contact, Advisor spelling, PyTorch, PDF metadata, US quote style, national-round award bullet, unified dates.",
       "previousSha256": "404b08bf922b84ad2395cbdcd7e3959b3c8322977ed5d6ee87f6fdfa83a618c5"
+    },
+    {
+      "path": "/cv.pdf",
+      "date": "2026-11-23",
+      "reason": "Clarify the Excellence Award was in the preliminary round of the 2026 National Creative Capstone Design Competition.",
+      "previousSha256": "205c01db624e707d27866adc516fcab2c6dc36e2330416f8aa3645aff2bf8299"
     }
   ],
   "authorizedContentUpdates": [
