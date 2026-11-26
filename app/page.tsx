@@ -25,7 +25,7 @@ export default function Home() {
           <div className="interest-list name-tags">
             {interests.map((interest) => <span key={interest}>{interest}</span>)}
           </div>
-          <p className="affiliation">B.E. Student, Mechanical Engineering · Yonsei University</p>
+          <p className="affiliation">B.S. Student, Mechanical Engineering · Yonsei University</p>
           <p>
             Hi! I am an undergraduate student in Mechanical Engineering at Yonsei University.
             I&apos;m interested in learning-based control for robots, with a focus on humanoid locomotion,
@@ -67,23 +67,6 @@ export default function Home() {
       <section className="content-section" id="publication" aria-labelledby="publication-title">
         <h2 id="publication-title">Publication & Working Paper</h2>
         <article className="publication-item">
-          <PublicationImage src="/images/cohub.jpg" alt="CoHuB multi-humanoid collaboration benchmark" />
-          <div className="publication-body">
-            <div className="publication-year">2026</div>
-            <h3>CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration</h3>
-            <p>
-              Hyunjin Park<sup>*</sup>, Jebeom Chae<sup>*</sup>, Minwoo Park<sup>*</sup>,{" "}
-              <strong>Sunghyun Park</strong>, Hanjun Yoo, Seoyeon Choi, Soochul Yoo, Joohwan Seo,
-              Sarmad Idrees, Jae-Sang Hyun, Jongmin Lee, Roberto Horowitz, Youngwoon Lee, Jongeun Choi
-            </p>
-            <p className="venue"><sup>*</sup> Co-first authors.</p>
-            <p className="venue"><strong>Accepted to NeurIPS 2026 Robot Learning Workshop.</strong> Under review for ICLR 2027.</p>
-            <div className="item-links">
-              <a href="https://meat124.github.io/CoHuB/" target="_blank" rel="noreferrer">Project</a>
-            </div>
-          </div>
-        </article>
-        <article className="publication-item">
           <PublicationImage src="/images/JOSE_fig.png" alt="JOSE main figure" />
           <div className="publication-body">
             <div className="publication-year">2026</div>
@@ -94,6 +77,23 @@ export default function Home() {
             <div className="item-links">
               <a href="https://edipark.github.io/jose-humanoid/" target="_blank" rel="noreferrer">Project</a>
               <a href="https://github.com/edipark/jose-humanoid" target="_blank" rel="noreferrer">Code</a>
+            </div>
+          </div>
+        </article>
+        <article className="publication-item">
+          <PublicationImage src="/images/cohub.jpg" alt="CoHuB multi-humanoid collaboration benchmark" />
+          <div className="publication-body">
+            <div className="publication-year">2026</div>
+            <h3>CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration</h3>
+            <p>
+              Hyunjin Park<sup>*</sup>, Jebeom Chae<sup>*</sup>, Minwoo Park<sup>*</sup>,{" "}
+              <strong>Sunghyun Park</strong>, Hanjun Yoo, Seoyeon Choi, Soochul Yoo, Joohwan Seo,
+              Sarmad Idrees, Jae-Sang Hyun, Jongmin Lee, Roberto Horowitz, Youngwoon Lee, Jongeun Choi
+            </p>
+            <p className="venue"><sup>*</sup> Co-first authors.</p>
+            <p className="venue"><strong>Accepted to the 8th Robot Learning Workshop at NeurIPS 2026.</strong> Under review for ICLR 2027.</p>
+            <div className="item-links">
+              <a href="https://meat124.github.io/CoHuB/" target="_blank" rel="noreferrer">Project</a>
             </div>
           </div>
         </article>

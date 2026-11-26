@@ -60,6 +60,6 @@ export const news: Array<{ date: string; text: string }> = [
   },
   {
     date: "Oct. 2026",
-    text: "CoHuB accepted to the NeurIPS 2026 Robot Learning Workshop.",
+    text: "CoHuB accepted to the 8th Robot Learning Workshop at NeurIPS 2026.",
   },
 ];
