@@ -55,6 +55,10 @@ export const interests = [
 
 export const news: Array<{ date: string; text: string }> = [
   {
+    date: "Dec. 2026",
+    text: "CoHuB accepted to ICLR 2027.",
+  },
+  {
     date: "Nov. 2026",
     text: "JOSE accepted as a poster to the IEEE RAS Humanoids 2026 Workshop on Trustworthy Humanoid Systems.",
   },
